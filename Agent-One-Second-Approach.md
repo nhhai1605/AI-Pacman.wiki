@@ -118,7 +118,7 @@ if pacmanStates:
 
 ## Conclusions from attempt and forward strategy
 
-To sum, the team was very happy with the results that were being received from the daily feedback, which is why it was decided to stick with this approach for the final submission, fine tuning was done to help achieve better results. The team found that the results were very consistent in the 70-80% range and did not want to alter the approach further which could have set back the results being received. With the help of [the Flexible Agent Two with Decision Tree + A* heuristic search + Goal Recognition](Agent-Two-Approach-Two), we finally get our peak result at 89% and an average of 80%:
+To sum, the team was very happy with the results that were being received from the daily feedback, which is why it was decided to stick with this approach for the final submission, fine tuning was done to help achieve better results. The team found that the results were very consistent in the 70-80% range and did not want to alter the approach further which could have set back the results being received. With the help of [the Flexible Agent Two with Decision Tree + A* heuristic search + Goal Recognition](Agent-Two-Second-Approach), we finally get our peak result at 89% and an average of 80%:
 ![image](https://user-images.githubusercontent.com/68266079/196939453-a24aad7b-0bd6-471f-b8ad-45cbbcdb8e1f.png)
 
 
