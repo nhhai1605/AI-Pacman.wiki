@@ -172,7 +172,7 @@ Moreover, we also fixed the issue of the agent kept patrolling the food even whe
 
 ## Conclusions from attempt and forward strategy
 
-To sum, the results that were being received towards the end of the deadline were far superior and exceeded the teams expectations. With that in mind it was decided that this approach would the best for the final submission as the team did not want to possibly jeopardize the results by changing the approach. After many testing attempts and bug fixing sessions, with the help of [the Flexible Agent One with Decision Tree + UCS + Goal Recognition](https://github.com/RMIT-COSC1127-1125-AI22/contest-haq2/wiki/Agent-One-Approach-Two), we finally get our peak result at 89% and an average of 80%: 
+To sum, the results that were being received towards the end of the deadline were far superior and exceeded the teams expectations. With that in mind it was decided that this approach would the best for the final submission as the team did not want to possibly jeopardize the results by changing the approach. After many testing attempts and bug fixing sessions, with the help of [the Flexible Agent One with Decision Tree + UCS + Goal Recognition](https://github.com/nhhai1605/AI-Pacman/wiki/Agent-One-Approach-Two), we finally get our peak result at 89% and an average of 80%: 
 
 ![image](https://user-images.githubusercontent.com/68266079/196958910-a6f1fa9b-da28-48c4-b32a-9686d50a2494.png)
 
