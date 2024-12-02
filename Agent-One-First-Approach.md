@@ -15,7 +15,7 @@ We chose the Expectimax algorithm for many reasons. First, it is significantly f
 [Back to top](#table-of-contents)
 
 ## Application  
-Since it was the initial and first attempt, we chose the simplest tactic which is to go offensive until there are only 2 foods left or until the game ends. The agent will use the Expectimax algorithm all time and only when it detects any ghosts, then the ghost list gets updated and the Min in the algorithm will occurs. The evaluation function will based on the current position of the agent and the score will be affected by factors like distance to closest food, distance to closest ghost if there are any inside the detection range, the distance to the capsule, is the agent closer to the capsule than the ghost and so on. Here is the snippet from [the Evaluation Function](https://github.com/RMIT-COSC1127-1125-AI22/contest-haq2/blob/c8a77439f43566e5a660116b122da5c2e59699e8/myTeam.py):
+Since it was the initial and first attempt, we chose the simplest tactic which is to go offensive until there are only 2 foods left or until the game ends. The agent will use the Expectimax algorithm all time and only when it detects any ghosts, then the ghost list gets updated and the Min in the algorithm will occurs. The evaluation function will based on the current position of the agent and the score will be affected by factors like distance to closest food, distance to closest ghost if there are any inside the detection range, the distance to the capsule, is the agent closer to the capsule than the ghost and so on. Here is the snippet from the Evaluation Function
 
 ```python
 def getFindingFoodEval():
